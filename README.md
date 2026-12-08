@@ -1,16 +1,13 @@
-## Hi there 👋
+## hello from Malaysia, i'm alphaextrava 👋
 
-<!--
-**alphaextrava/alphaextrava** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Writing code, breaking things, and learning something new every day. Based in Malaysia.
 
-Here are some ideas to get you started:
+- ⚡ Fun fact: I debug faster with music on
+- 📫 How to reach me: **@alphaextrava** on GitHub
+- ✨ I prefer boring solutions that work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=alphaextrava&hide_border=true&theme=rogue" alt="Contribution graph" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=alphaextrava&hide_border=true&theme=radical" alt="Commit streak" />
+
+<img src="https://img.shields.io/badge/Neovim-bd93f9?style=for-the-badge&logoColor=white" alt="Neovim" /> <img src="https://img.shields.io/badge/JavaScript-bd93f9?style=for-the-badge&logoColor=white" alt="JavaScript" /> <img src="https://img.shields.io/badge/Python-bd93f9?style=for-the-badge&logoColor=white" alt="Python" />
